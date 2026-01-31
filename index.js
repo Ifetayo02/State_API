@@ -135,7 +135,7 @@ const States=[
         Governor:"Bello Matawalle",
     },
 ];
-app.get('/States',(req,res)=>{
+app.get('/',(req,res)=>{
     res.send(States);
 });
 
